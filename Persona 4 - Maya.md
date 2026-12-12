@@ -10,7 +10,7 @@ Part of our TPL AI for Digital Rights hackathon project, the cookie and terms he
 | **Represents** | Everyday consumers using health & wellness apps |
 | **Situation** | Uses VitalSync to track daily workouts, sleep quality, heart rate, and menstrual cycle |
 | **Barrier** | Assumes intimate health metrics are protected by medical confidentiality (like doctor-patient HIPAA/PIPEDA rules). Clicks "Agree & Continue" quickly to sync her smartwatch. |
-| **What she needs** | Direct privacy warnings about health data monetization, third-party broker sharing, and permanent data retention |
+| **What she needs** | Direct privacy warnings about health data monetization, third-party broker sharing, law enforcement subpoenas, and permanent data retention |
 | **Helper settings** | English · standard reading level · normal text size |
 
 ---
@@ -34,6 +34,7 @@ Part of our TPL AI for Digital Rights hackathon project, the cookie and terms he
 
 ### Privacy policy
 
+- ⚠️ **Hands cycle logs & routes to police without notice:** Cooperates with law enforcement requests, subpoenas, and warrants, disclosing recorded symptoms, menstrual cycle dates, and GPS route history without notifying the user.
 - ⚠️ **Shares reproductive and cycle data with marketers:** Inferred cycle phases, symptom frequencies, and pregnancy milestones can be shared with commercial research partners, advertising networks, and data aggregators.
 - ⚠️ **Shares sleep and recovery metrics with insurance partners:** If connected to corporate wellness programs or insurers, sleep scores and recovery metrics are shared to evaluate discounts or underwriting risk tiers.
 - ⚠️ **GPS workout tracking runs in the background:** Real-time GPS location is collected continuously during outdoor workouts and used for commercial foot-traffic analytics.
@@ -50,12 +51,12 @@ Part of our TPL AI for Digital Rights hackathon project, the cookie and terms he
 
 ## Demo outcome
 
-**6 → 0** outside trackers after Protect me · **11** clauses explained · **3 of 3** documents checked
+**6 → 0** outside trackers after Protect me · **12** clauses explained · **3 of 3** documents checked
 
 ---
 
 ## Talking points for the presentation
 
 1. "Most people assume their health and period tracking apps carry doctor-patient confidentiality. Legally, they do not."
-2. "VitalSync claims 'Your data stays private,' but behind that banner are 6 trackers and a clause that lets them share inferred cycle stages with advertisers and sleep metrics with insurers."
-3. "Notice the terms: if your sensitive health data gets breached in a hack, you have waived your right to join a class action lawsuit."
+2. "VitalSync claims 'Your data stays private,' but behind that banner are 6 trackers and a clause that lets them hand over menstrual cycle logs and GPS routes to law enforcement under subpoena without notifying you."
+3. "They also share inferred cycle stages with advertisers, sleep scores with insurers, and waive your right to join a class action if your health data is breached."
