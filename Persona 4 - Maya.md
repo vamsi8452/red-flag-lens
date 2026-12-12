@@ -58,5 +58,5 @@ Part of our TPL AI for Digital Rights hackathon project, the cookie and terms he
 ## Talking points for the presentation
 
 1. "Most people assume their health and period tracking apps carry doctor-patient confidentiality. Legally, they do not."
-2. "VitalSync claims 'Your data stays private,' but behind that banner are 6 trackers and a clause that lets them hand over menstrual cycle logs and GPS routes to law enforcement under subpoena without notifying you."
+2. "VitalSync claims 'Your data stays private,' but behind that banner are 6 trackers and a clause that lets them hand over menstrual cycle logs and GPS routes to law enforcement under subpoena without notifying you—especially critical for people living in or traveling through jurisdictions with restricted reproductive healthcare."
 3. "They also share inferred cycle stages with advertisers, sleep scores with insurers, and waive your right to join a class action if your health data is breached."
