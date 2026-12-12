@@ -1,0 +1,10 @@
+{"brands":[
+ {"name":"Interac","tokens":["interac"],"domains":["payments.interac.example"]},
+ {"name":"Canada Revenue Agency","tokens":["cra","revenue agency"],"domains":["cra-arc.gc.example"]},
+ {"name":"Canada Post","tokens":["canada post","canadapost"],"domains":["canadapost-postescanada.example"]},
+ {"name":"Microsoft","tokens":["microsoft","rnicrosoft"],"domains":["microsoft.example"]},
+ {"name":"Maple Shield Bank","tokens":["maple shield","mapleshield"],"domains":["mapleshieldbank.example"]},
+ {"name":"IRCC","tokens":["ircc"],"domains":["ircc.gc.example"]},
+ {"name":"Toronto Hydro","tokens":["toronto hydro","torontohydro"],"domains":["torontohydro.example"]},
+ {"name":"CBC","tokens":["cbc"],"domains":["cbc.example"]}],
+ "freeMail":["freemail.test","othermail.test","mailbox.test"]}

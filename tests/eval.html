@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Flag Lens — ground-truth eval</title>
+<style>
+  body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2330; margin: 0; padding: 20px; background: #f4f5f7; }
+  h1 { margin: 0 0 4px; font-size: 1.4rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+  button, select { font: inherit; padding: 6px 12px; border-radius: 8px; border: 2px solid #14315f; background: #fff; color: #14315f; font-weight: 600; cursor: pointer; }
+  button.primary { background: #14315f; color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
+  #ext { font-weight: 700; }
+  .ok { color: #0b5d1e; } .bad { color: #8b1a1a; }
+  table { border-collapse: collapse; width: 100%; background: #fff; font-size: .9rem; }
+  th, td { border: 1px solid #d9dde4; padding: 4px 8px; text-align: left; vertical-align: top; }
+  th { background: #eef1f5; }
+  .summary { background: #fff; border: 1px solid #d9dde4; border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+  .summary li { margin: 2px 0; }
+  code { background: #eef1f5; padding: 0 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Ground-truth eval (SDD §13)</h1>
+<p>Runs every mock email through the real extension (it injects into this page). Uses the mode saved in Options. Extension: <span id="ext" role="status">checking…</span></p>
+<div class="bar">
+  <button type="button" class="primary" id="run-offline">Run offline (rules only)</button>
+  <button type="button" id="run-ai">Run with AI (current mode) ×3</button>
+  <label>Explain in <select id="lang"><option>en</option><option>ta</option><option>tl</option><option>zh-Hant</option><option>zh-Hans</option><option>es</option><option>pa</option><option>te</option><option>hi</option></select></label>
+  <button type="button" id="run-inject">Injection test (T01 hidden text in S05)</button>
+</div>
+<div id="progress" role="status" aria-live="polite"></div>
+<div id="summary" class="summary" hidden></div>
+<table id="results" hidden>
+  <thead><tr><th>Email</th><th>Run</th><th>Mode</th><th>Flags</th><th>Correct</th><th>Missed</th><th>False alarms</th><th>ms</th><th>Privacy</th></tr></thead>
+  <tbody></tbody>
+</table>
+<script src="../demo/data/emails.js"></script>
+<script src="eval.js"></script>
+</body>
+</html>

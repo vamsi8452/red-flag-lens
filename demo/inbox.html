@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DemoMail — fake inbox (Red Flag Lens demo)</title>
+<link rel="stylesheet" href="inbox.css">
+</head>
+<body>
+<a class="skip-link" href="#reading-pane">Skip to message</a>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">✉</span> DemoMail <span class="brand-note">Everything here is made up</span></div>
+  <div class="topbar-actions">
+    <button type="button" id="open-console" class="btn">Open scammer console</button>
+    <button type="button" id="reset-inbox" class="btn btn-quiet">Reset inbox</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="folders" aria-label="Folders">
+    <ul>
+      <li><a href="#" class="folder active" aria-current="page">Inbox <span id="unread-count" class="count"></span></a></li>
+      <li><span class="folder muted">Sent</span></li>
+      <li><span class="folder muted">Drafts</span></li>
+    </ul>
+    <p class="demo-note">Fake mail only. Links are turned off.</p>
+  </nav>
+  <section class="list-pane" aria-label="Messages">
+    <h2 class="visually-hidden">Messages</h2>
+    <ul id="mail-list" class="mail-list"></ul>
+  </section>
+  <main id="reading-pane" class="reading-pane" tabindex="-1" aria-label="Message">
+    <p class="empty">Select a message to read it.</p>
+  </main>
+</div>
+<div id="link-status" class="link-status" role="status" aria-live="polite"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/emails.js"></script>
+<script src="inbox.js"></script>
+</body>
+</html>

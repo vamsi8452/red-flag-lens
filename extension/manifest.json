@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Red Flag Lens — Inbox Guard (demo)",
+  "version": "0.1.0",
+  "description": "Flags warning signs in a FAKE demo inbox. Warnings, not verdicts.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*", "file:///*", "https://api.anthropic.com/*"],
+  "optional_host_permissions": ["https://api.openai.com/*", "https://generativelanguage.googleapis.com/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "content_scripts": [{
+    "matches": ["http://localhost/*", "http://127.0.0.1/*", "file:///*"],
+    "include_globs": ["*inbox.html*", "*eval.html*"],
+    "js": ["content/ns.js", "content/extract.js", "content/rules.js", "content/redact.js",
+           "content/speak.js", "content/banner.js", "content/notes.js", "content/main.js"],
+    "css": ["content/banner.css"],
+    "run_at": "document_idle"
+  }],
+  "web_accessible_resources": [{"resources": ["data/*.json"],
+    "matches": ["http://localhost/*", "http://127.0.0.1/*", "file:///*"]}],
+  "options_page": "options.html"
+}

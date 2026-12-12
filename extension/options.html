@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Flag Lens — Options</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <h1>Red Flag Lens — Inbox Guard <span class="tag">demo</span></h1>
+  <p class="lead">Flags warning signs in a <strong>fake</strong> demo inbox. Warnings, not verdicts.</p>
+
+  <form id="form" novalidate>
+    <fieldset>
+      <legend>Mode</legend>
+      <label><input type="radio" name="mode" value="full"> <strong>Full</strong> — orchestrator, 3 specialists, checker, explainer (~5 calls)</label>
+      <label><input type="radio" name="mode" value="cheap"> <strong>Cheap</strong> — one merged call + explainer (2 calls)</label>
+      <label><input type="radio" name="mode" value="offline"> <strong>Offline</strong> — rules and keywords only, nothing is sent</label>
+      <label><input type="radio" name="mode" value="fixtures"> <strong>Fixtures</strong> — saved demo answers, nothing is sent</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>AI provider</legend>
+      <label for="provider">Provider</label>
+      <select id="provider"></select>
+      <label for="model">Model</label>
+      <input id="model" list="models" autocomplete="off" spellcheck="false">
+      <datalist id="models"></datalist>
+      <label for="apiKey">API key</label>
+      <input id="apiKey" type="password" autocomplete="off" spellcheck="false" aria-describedby="key-help">
+      <p id="key-help" class="help">Stored only in this browser (chrome.storage.local) and sent only to the provider's API host. Use a spend-limited key and revoke it after the event. Leave blank to keep the saved key.</p>
+      <div class="row">
+        <button type="button" id="test">Test key</button>
+        <button type="button" id="clear-key" class="quiet">Remove saved key</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Language</legend>
+      <label for="lang">Explanations and banner language</label>
+      <select id="lang"></select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Demo fixtures</legend>
+      <label><input type="checkbox" id="recordFixtures"> Record fixtures: save every successful AI answer (redacted text only) as a demo backup</label>
+      <p class="help">Record while wifi works, in each language you plan to show (en, ta, tl, zh-Hant). Then export and replace <code>extension/data/fixtures.json</code>.</p>
+      <div class="row">
+        <button type="button" id="export">Export fixtures.json</button>
+        <button type="button" id="clear-fixtures" class="quiet">Clear recorded fixtures</button>
+      </div>
+      <p id="fixture-count" class="help"></p>
+    </fieldset>
+
+    <div class="row">
+      <button type="submit" class="primary">Save</button>
+    </div>
+  </form>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p class="help" id="usage"></p>
+
+  <section class="privacy">
+    <h2>What is stored</h2>
+    <ul>
+      <li>Your settings above (mode, language, provider, model, key) and display preferences, in chrome.storage.local.</li>
+      <li>Recorded fixtures (redacted text only) if you turn recording on.</li>
+      <li>A daily counter (cap: 300 analyses per day).</li>
+    </ul>
+    <p>Names, phone numbers, addresses and other personal details are replaced with labels like [NAME_1] inside the page before anything is sent. The label map stays in memory and is never stored or sent.</p>
+  </section>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>

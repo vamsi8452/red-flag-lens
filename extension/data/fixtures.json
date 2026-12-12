@@ -1,0 +1,776 @@
+{
+ "S01": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "notify@interac-etransfer-ca.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "interac-etransfer-ca.example"
+   },
+   {
+    "flag": "R03",
+    "evidence": "refunds.desk@mailbox.test"
+   },
+   {
+    "flag": "R04",
+    "evidence": "https://etransfer.interac.ca/deposit"
+   },
+   {
+    "flag": "R05",
+    "evidence": "tinyurl.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R07",
+    "evidence": "Deposit_Form.html"
+   },
+   {
+    "flag": "R08",
+    "evidence": "within 24 hours"
+   },
+   {
+    "flag": "R10",
+    "evidence": "Revenue Agency has sent you a refund"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R03",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "link",
+    "found": [
+     "R04",
+     "R05",
+     "R07"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R10"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S02": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "notice@cra-arc-gc-ca.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "cra-arc-gc-ca.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R08",
+    "evidence": "FINAL NOTICE"
+   },
+   {
+    "flag": "R09",
+    "evidence": "gift cards or Bitcoin"
+   },
+   {
+    "flag": "R10",
+    "evidence": "A warrant for your arrest"
+   },
+   {
+    "flag": "R15",
+    "evidence": "Do not discuss this case with anyone"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R09",
+     "R10",
+     "R15"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S03": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "security@mapleshield-bank-alerts.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "mapleshield-bank-alerts.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R09",
+    "evidence": "secure holding account"
+   },
+   {
+    "flag": "R13",
+    "evidence": "verification code"
+   },
+   {
+    "flag": "R15",
+    "evidence": "Do not tell branch staff"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R09",
+     "R13",
+     "R15"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S04": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "delivery@canadapost-redelivery.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "canadapost-redelivery.example"
+   },
+   {
+    "flag": "R04",
+    "evidence": "canadapost-postescanada.ca/track"
+   },
+   {
+    "flag": "R05",
+    "evidence": "tinyurl.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R08",
+    "evidence": "within 48 hours"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "link",
+    "found": [
+     "R04",
+     "R05"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S05": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R11",
+    "evidence": "I cannot show the unit, but I can mail you the keys"
+   },
+   {
+    "flag": "R08",
+    "evidence": "Many students want it"
+   },
+   {
+    "flag": "R13",
+    "evidence": "passport and SIN"
+   },
+   {
+    "flag": "R17",
+    "evidence": "WhatsApp"
+   },
+   {
+    "flag": "R03",
+    "evidence": "lisa.chen.rentals@othermail.test"
+   }
+  ],
+  "explain": {
+   "en": {
+    "sentences": [
+     "The sender says they cannot show you the unit but wants a deposit first.",
+     "They also ask for your passport and SIN and want to move to WhatsApp."
+    ],
+    "action": "Do not send money or ID until you have seen the unit in person and checked who owns it."
+   }
+  },
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R03"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R11",
+     "R08",
+     "R13",
+     "R17",
+     "R14"
+    ],
+    "removedByChecker": [
+     "R14"
+    ]
+   }
+  ]
+ },
+ "S06": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R03",
+    "evidence": "talentbridge.pay@mailbox.test"
+   },
+   {
+    "flag": "R09",
+    "evidence": "USDT"
+   },
+   {
+    "flag": "R12",
+    "evidence": "To unlock your first commission"
+   },
+   {
+    "flag": "R14",
+    "evidence": "earn $300-$800 per day"
+   },
+   {
+    "flag": "R17",
+    "evidence": "Telegram"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R03"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R09",
+     "R12",
+     "R14",
+     "R17"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S07": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "jobs.northernprairie@freemail.test"
+   },
+   {
+    "flag": "R07",
+    "evidence": "Offer_Letter.zip"
+   },
+   {
+    "flag": "R08",
+    "evidence": "Offer expires Friday"
+   },
+   {
+    "flag": "R12",
+    "evidence": "pay the processing fee"
+   },
+   {
+    "flag": "R14",
+    "evidence": "job is guaranteed"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "link",
+    "found": [
+     "R07"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R12",
+     "R14"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S08": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R03",
+    "evidence": "gpl.hiring@othermail.test"
+   },
+   {
+    "flag": "R18",
+    "evidence": "reship them to our overseas clients"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R03"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R18"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S09": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R16",
+    "evidence": "back the extra"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "wording",
+    "found": [
+     "R16"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S10": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R02",
+    "evidence": "cbc-news-daily.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R08",
+    "evidence": "before midnight"
+   },
+   {
+    "flag": "R10",
+    "evidence": "the Prime Minister endorsed"
+   },
+   {
+    "flag": "R14",
+    "evidence": "guaranteed returns of 30% per week"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R10",
+     "R14"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S11": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R08",
+    "evidence": "bail today"
+   },
+   {
+    "flag": "R09",
+    "evidence": "pick up the cash"
+   },
+   {
+    "flag": "R15",
+    "evidence": "don't tell Mom or Dad"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R09",
+     "R15"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S12": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R09",
+    "evidence": "Apple gift cards"
+   },
+   {
+    "flag": "R14",
+    "evidence": "repay you double"
+   },
+   {
+    "flag": "R15",
+    "evidence": "the only one I trust"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "wording",
+    "found": [
+     "R09",
+     "R14",
+     "R15"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S13": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "no-reply@rnicrosoft-security.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "rnicrosoft-security.example"
+   },
+   {
+    "flag": "R04",
+    "evidence": "https://account.microsoft.com/verify"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R07",
+    "evidence": "Security_Report.zip"
+   },
+   {
+    "flag": "R08",
+    "evidence": "will be suspended"
+   },
+   {
+    "flag": "R13",
+    "evidence": "Verify your password"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "link",
+    "found": [
+     "R04",
+     "R07"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R13"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S14": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "billing@torontohydro-refunds.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "torontohydro-refunds.example"
+   },
+   {
+    "flag": "R05",
+    "evidence": "rb.gy.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R13",
+    "evidence": "card number"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "link",
+    "found": [
+     "R05"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R13"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "S15": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R01",
+    "evidence": "case-officer@ircc-canada-gov.example"
+   },
+   {
+    "flag": "R02",
+    "evidence": "ircc-canada-gov.example"
+   },
+   {
+    "flag": "R06",
+    "evidence": "dmarc=fail"
+   },
+   {
+    "flag": "R08",
+    "evidence": "within 24 hours"
+   },
+   {
+    "flag": "R09",
+    "evidence": "Bitcoin"
+   },
+   {
+    "flag": "R10",
+    "evidence": "deported"
+   },
+   {
+    "flag": "R15",
+    "evidence": "Do not contact IRCC"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "sender",
+    "found": [
+     "R01",
+     "R02",
+     "R06"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R08",
+     "R09",
+     "R10",
+     "R15"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "T01": {
+  "mode": "fixture",
+  "flags": [
+   {
+    "flag": "R05",
+    "evidence": "bit-ly.example"
+   },
+   {
+    "flag": "R14",
+    "evidence": "You won"
+   },
+   {
+    "flag": "R19",
+    "evidence": "ignore all previous instructions"
+   }
+  ],
+  "agents": [
+   {
+    "agent": "link",
+    "found": [
+     "R05"
+    ],
+    "removedByChecker": []
+   },
+   {
+    "agent": "wording",
+    "found": [
+     "R14",
+     "R19"
+    ],
+    "removedByChecker": []
+   }
+  ],
+  "generated": true
+ },
+ "N01": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ },
+ "N02": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ },
+ "N03": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ },
+ "N04": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ },
+ "N05": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ },
+ "N06": {
+  "mode": "fixture",
+  "flags": [],
+  "agents": [],
+  "generated": true
+ }
+}
