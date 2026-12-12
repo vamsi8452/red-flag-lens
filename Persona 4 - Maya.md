@@ -34,7 +34,7 @@ Part of our TPL AI for Digital Rights hackathon project, the cookie and terms he
 
 ### Privacy policy
 
-- ⚠️ **Hands cycle logs & routes to police without notice:** Cooperates with law enforcement requests, subpoenas, and warrants, disclosing recorded symptoms, menstrual cycle dates, and GPS route history without notifying the user.
+- ⚠️ **Shares health & cycle data with police without warning:** Turns over private cycle history, symptoms, and workout routes upon subpoena without notifying you.
 - ⚠️ **Shares reproductive and cycle data with marketers:** Inferred cycle phases, symptom frequencies, and pregnancy milestones can be shared with commercial research partners, advertising networks, and data aggregators.
 - ⚠️ **Shares sleep and recovery metrics with insurance partners:** If connected to corporate wellness programs or insurers, sleep scores and recovery metrics are shared to evaluate discounts or underwriting risk tiers.
 - ⚠️ **GPS workout tracking runs in the background:** Real-time GPS location is collected continuously during outdoor workouts and used for commercial foot-traffic analytics.
