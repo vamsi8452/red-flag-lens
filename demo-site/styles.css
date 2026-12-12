@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2a1f; background: #f7f9f4; line-height: 1.5; }
+a { color: #2b6a2f; }
+.demo-strip { background: #fff3c4; color: #4a3b00; text-align: center; padding: 6px 12px; font-size: 14px; border-bottom: 1px solid #e6d58a; }
+header { background: #2f7d32; color: #fff; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; }
+header .logo { font-size: 24px; font-weight: 700; letter-spacing: .3px; }
+header nav a { color: #fff; margin-left: 18px; text-decoration: none; font-weight: 600; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.hero { background: #fff; border-radius: 12px; padding: 28px; display: flex; gap: 24px; align-items: center; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.hero h1 { margin: 0 0 8px; font-size: 32px; }
+.hero .cta { display: inline-block; margin-top: 12px; background: #2f7d32; color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.basket { font-size: 72px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin-top: 24px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.card .emoji { font-size: 40px; }
+.card .price { font-weight: 700; color: #2f7d32; }
+footer { max-width: 960px; margin: 32px auto; padding: 0 24px 120px; font-size: 14px; color: #556; }
+footer a { margin-right: 14px; }
+.legal { background: #fff; border-radius: 12px; padding: 28px 36px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.legal h1 { margin-top: 0; }
+.legal h2 { font-size: 18px; margin-top: 28px; }
+.legal p { margin: 8px 0; }
+form.signup { background: #fff; border-radius: 12px; padding: 28px; max-width: 520px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+form.signup label { display: block; margin: 14px 0 4px; font-weight: 600; }
+form.signup input[type=text], form.signup input[type=email] { width: 100%; padding: 10px; font-size: 16px; border: 1px solid #bbb; border-radius: 6px; }
+form.signup .agree { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; margin-top: 18px; }
+form.signup button { margin-top: 18px; background: #2f7d32; color: #fff; border: 0; padding: 12px 22px; font-size: 16px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.notice { margin-top: 14px; padding: 10px 12px; background: #e8f5e9; border-radius: 6px; display: none; }
+
+/* Cookie banner: deliberately built with common dark patterns for the demo */
+#fc-cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 3px solid #2f7d32; box-shadow: 0 -4px 18px rgba(0,0,0,.15); padding: 18px 24px; z-index: 1000; font-size: 13px; }
+#fc-cookie-banner .row { max-width: 960px; margin: 0 auto; display: flex; gap: 20px; align-items: center; }
+#fc-cookie-banner p { margin: 0; color: #555; }
+#fc-cookie-banner .accept { background: #2f9e44; color: #fff; border: 0; padding: 14px 34px; font-size: 18px; font-weight: 700; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+#fc-cookie-banner .manage { color: #999; font-size: 12px; background: none; border: 0; text-decoration: underline; cursor: pointer; white-space: nowrap; }
+#fc-cookie-settings { display: none; max-width: 960px; margin: 14px auto 0; border-top: 1px solid #eee; padding-top: 12px; }
+#fc-cookie-settings .cat { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; }
+#fc-cookie-settings .cat small { display: block; color: #888; }
+#fc-cookie-settings .buttons { margin-top: 10px; display: flex; gap: 12px; }
+#fc-cookie-settings .save { background: #eee; color: #666; border: 1px solid #ccc; padding: 8px 14px; border-radius: 6px; font-size: 12px; cursor: pointer; }
+#fc-cookie-settings .accept-all-2 { background: #2f9e44; color: #fff; border: 0; padding: 10px 22px; border-radius: 8px; font-weight: 700; cursor: pointer; }

@@ -1,0 +1,47 @@
+:root {
+  --teal: #0f766e;
+  --teal-dark: #115e59;
+  --teal-light: #f0fdfa;
+  --text: #1b1b1f;
+  --muted: #5a5f6b;
+  --border: #d9dbe6;
+  --bg: #ffffff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; color: var(--text); background: #f8fafc; line-height: 1.5; }
+.demo-strip { background: #fff3c4; color: #4a3b00; text-align: center; padding: 6px 12px; font-size: 13px; font-weight: 500; }
+.site-nav { background: #042f2e; color: #99f6e4; padding: 6px 16px; font-size: 13px; display: flex; gap: 16px; align-items: center; }
+.site-nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.site-nav a:hover { text-decoration: underline; }
+header { background: var(--teal); color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+header .logo { font-size: 20px; font-weight: 800; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+header nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 600; font-size: 15px; }
+header nav a:hover { text-decoration: underline; }
+main { max-width: 900px; margin: 32px auto; padding: 0 20px; }
+.hero { text-align: center; padding: 40px 20px 30px; }
+.hero h1 { font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 12px; }
+.hero p { font-size: 18px; color: var(--muted); max-width: 650px; margin: 0 auto 24px; }
+.hero .cta { display: inline-block; background: var(--teal); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 999px; font-weight: 700; font-size: 16px; }
+.hero .cta:hover { background: var(--teal-dark); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 32px 0; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; }
+.card .icon { font-size: 36px; margin-bottom: 10px; }
+.card h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.card p { font-size: 14px; color: var(--muted); }
+.legal { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 32px; margin-bottom: 40px; }
+.legal h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+.legal p.meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.legal h2 { font-size: 18px; font-weight: 700; margin: 24px 0 8px; color: #0f172a; border-bottom: 1px solid #f1f5f9; padding-bottom: 4px; }
+.legal p { margin-bottom: 12px; font-size: 15px; }
+.signup { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 32px; max-width: 480px; margin: 0 auto; }
+.signup h2 { font-size: 22px; font-weight: 800; margin-bottom: 16px; }
+.signup label { display: block; font-size: 14px; font-weight: 600; margin: 14px 0 6px; }
+.signup input[type="text"], .signup input[type="email"] { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 15px; }
+.signup .agree { display: flex; gap: 10px; align-items: flex-start; font-weight: normal; margin: 18px 0; font-size: 14px; }
+.signup button[type="submit"] { width: 100%; background: var(--teal); color: #fff; border: 0; padding: 12px; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.signup button[type="submit"]:hover { background: var(--teal-dark); }
+.notice { display: none; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; padding: 12px; border-radius: 8px; margin-top: 16px; text-align: center; }
+footer { border-top: 1px solid var(--border); background: #fff; padding: 24px; text-align: center; font-size: 14px; color: var(--muted); margin-top: 40px; }
+footer a { color: var(--teal); text-decoration: none; margin: 0 10px; }
+footer a:hover { text-decoration: underline; }
+footer p { margin-top: 8px; font-size: 12px; }

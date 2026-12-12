@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account · FreshCart (demo)</title>
+<link rel="stylesheet" href="styles.css">
+<script src="consent.js"></script>
+</head>
+<body>
+<div class="demo-strip">Demo website for the TPL AI for Digital Rights hackathon. FreshCart is not a real company. Do not enter real information.</div>
+<header><a class="logo" href="index.html" style="color:#fff;text-decoration:none">🥕 FreshCart</a>
+<nav><a href="index.html">Shop</a><a href="signup.html">Create account</a></nav></header>
+<main>
+<h1>Create your FreshCart account</h1>
+<form class="signup" id="signup-form" novalidate>
+  <p><b>Demo only:</b> use made-up details. Nothing is sent anywhere.</p>
+  <label for="name">Name</label>
+  <input type="text" id="name" placeholder="e.g. Molly W." autocomplete="off">
+  <label for="email">Email</label>
+  <input type="email" id="email" placeholder="e.g. molly@example.com" autocomplete="off">
+  <label class="agree"><input type="checkbox" id="agree"> <span>I agree to the <a href="terms.html">Terms of Service</a>, the <a href="privacy.html">Privacy Policy</a> and the <a href="cookies.html">Cookie Policy</a>.</span></label>
+  <button type="submit">Create account</button>
+  <div class="notice" id="done">Demo account created. (Nothing was saved or sent.)</div>
+</form>
+<script>
+document.getElementById('signup-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('done').style.display = 'block';
+});
+</script>
+</main>
+<footer>
+<a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="cookies.html">Cookie Policy</a><a href="#" id="fc-reset">Reset demo (show the cookie banner again)</a>
+<p>© 2026 FreshCart Groceries Inc. (fictional)</p>
+</footer>
+</body>
+</html>
