@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #252039; background: #f8f6fb; --accent: #5b2a86; }
+body[data-site="pixelpals"] { --accent: #d6336c; background: #fff4f8; }
+.demo-strip { padding: 6px 12px; text-align: center; background: #fff3c4; color: #4a3b00; }
+header { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 14px 24px; background: var(--accent); color: white; }
+header a { color: white; text-decoration: none; } header nav a { margin-left: 16px; }
+.logo { font-size: 24px; font-weight: 700; }
+main, footer { max-width: 960px; margin: auto; padding: 24px; }
+footer { padding-bottom: 110px; } a { color: var(--accent); }
+.hero, .paper, .card { background: white; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px #0001; }
+.hero h1, .paper h1 { margin-top: 0; }
+.cta, form button { display: inline-block; background: var(--accent); color: white; border: 0; border-radius: 9px; padding: 11px 18px; text-decoration: none; font: inherit; font-weight: 700; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 20px; }
+.card span { font-size: 36px; } .card h2 { font-size: 18px; }
+form label { display: block; margin: 14px 0; } form input[type="text"], form input[type="email"] { display: block; width: 100%; max-width: 400px; padding: 8px; font: inherit; }
+.agree { display: flex; align-items: flex-start; gap: 8px; }
+article h2 { font-size: 18px; margin-top: 24px; }
+#story-cookie-banner { position: fixed; z-index: 1000; inset: 0; display: flex; justify-content: flex-start; align-items: center; padding: 16px; background: #0008; }
+#story-cookie-banner .banner-panel { width: min(520px, 94vw); max-height: 90vh; overflow: auto; padding: 22px; border-radius: 14px; background: white; box-shadow: 0 8px 30px #0003; }
+body[data-site="pixelpals"] #story-cookie-banner { inset: auto auto 16px 16px; padding: 0; background: transparent; }
+body[data-site="pixelpals"] #story-cookie-banner .banner-panel { width: min(380px, 92vw); border: 3px solid #f4a9ca; }
+#story-cookie-banner button { cursor: pointer; font: inherit; border-radius: 8px; padding: 10px; }
+#story-cookie-banner .accept { background: var(--accent); border: 0; color: white; font-weight: 700; }
+#story-cookie-banner .manage { background: transparent; border: 0; color: #666; text-decoration: underline; font-size: 12px; }
+#story-cookie-banner .settings { margin-top: 15px; border-top: 1px solid #ddd; padding-top: 10px; }
+#story-cookie-banner .settings label { display: block; margin: 9px 0; }

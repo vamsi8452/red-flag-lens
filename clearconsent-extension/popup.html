@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ClearConsent settings</title>
+<style>
+  body { width: 340px; margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1b1b1f; }
+  header { background: #3b4cca; color: #fff; padding: 10px 14px; font-weight: 700; font-size: 16px; }
+  main { padding: 12px 14px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #555a66; margin: 14px 0 6px; }
+  .personas { display: flex; gap: 6px; flex-wrap: wrap; }
+  .personas button { flex: 1; padding: 8px 6px; border: 2px solid #c7cbe6; background: #fff; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  .personas button[aria-pressed="true"] { border-color: #3b4cca; background: #eef1ff; font-weight: 700; }
+  label { display: block; margin: 8px 0 3px; font-weight: 600; }
+  select, input { width: 100%; box-sizing: border-box; padding: 7px; font-size: 14px; border: 1px solid #bbb; border-radius: 6px; }
+  .row { display: flex; gap: 8px; margin-top: 8px; }
+  .row button { flex: 1; padding: 8px; border-radius: 6px; border: 1px solid #8a8fa3; background: #fff; cursor: pointer; }
+  .row button.primary { background: #1f7a3a; color: #fff; border-color: #1f7a3a; font-weight: 700; }
+  .note { color: #555a66; font-size: 12px; margin: 6px 0; }
+  .status { font-weight: 600; margin: 6px 0; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f5a300; outline-offset: 1px; }
+</style>
+</head>
+<body>
+<header>🛡️ ClearConsent</header>
+<main>
+  <h2>Who is using this?</h2>
+  <div class="personas" id="personas"></div>
+
+  <h2>Settings</h2>
+  <label for="language">Language</label>
+  <select id="language"></select>
+  <label for="level">Reading level</label>
+  <select id="level">
+    <option value="simple">Simple</option>
+    <option value="standard">Standard</option>
+    <option value="kid">Kid</option>
+  </select>
+  <label for="size">Text size</label>
+  <select id="size">
+    <option value="normal">Normal</option>
+    <option value="large">Large</option>
+  </select>
+
+  <h2>AI service</h2>
+  <p class="status" id="keystatus"></p>
+  <label for="key">Key (kept in memory only, cleared when the browser closes)</label>
+  <input type="password" id="key" autocomplete="off" placeholder="Paste the team key">
+  <div class="row"><button class="primary" id="savekey">Use this key</button><button id="clearkey">Forget key</button></div>
+  <label for="model">Model</label>
+  <input type="text" id="model" autocomplete="off">
+  <label for="endpoint">Endpoint</label>
+  <input type="text" id="endpoint" autocomplete="off">
+  <p class="note">Only the text of terms, privacy and cookie policies is sent to the AI service, never what you type on websites. Demo: use made-up information only.</p>
+</main>
+<script src="i18n.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

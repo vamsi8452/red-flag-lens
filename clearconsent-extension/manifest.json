@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ClearConsent (hackathon demo)",
+  "version": "0.1.0",
+  "description": "Explains cookie banners and terms of service in plain words, in your language, with one button that protects you.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://openrouter.ai/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "ClearConsent settings", "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*"],
+      "js": ["i18n.js", "saved-results.js", "story-results.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
